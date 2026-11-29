@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Validador de Cedula Dominicana</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <div class="contenedor">
+        <h1>Validador de Cedula Dominicana</h1>
+        <p>Ingrese su numero de cedula para verificar su validez.</p>   
+        <form id="formCedula">
+            <label for="cedula">Numero de cedula (11 digitos):</label>
+            <input type="text" id="cedula" name="cedula" placeholder="001-0000000-9" maxlength="13" autocomplete="off" required>
+            
+            <div class="botones">
+                <button type="submit" id="btnValidar">Validar Cedula</button>
+                <button type="button" id="btnLimpiar">Limpiar</button>
+            </div>
+        </form>
+
+        <div id="resultado" class="resultado"></div>
+    </div>
+
+    <script src="validador.js"></script>
+</body>
+</html>

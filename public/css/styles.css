@@ -1,0 +1,234 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.oculto {
+    display: none !important;
+}
+
+.login-body {
+    background-color: #f0f2f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.login-card {
+    background: #ffffff;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 380px;
+}
+
+.login-card h2 {
+    color: #1e293b;
+    margin-bottom: 0.4rem;
+    text-align: center;
+}
+
+.subtitulo {
+    color: #64748b;
+    font-size: 0.9rem;
+    text-align: center;
+    margin-bottom: 1.5rem;
+}
+
+.campo {
+    margin-bottom: 1rem;
+}
+
+.campo label {
+    display: block;
+    margin-bottom: 0.4rem;
+    color: #334155;
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+.campo input {
+    width: 100%;
+    padding: 0.65rem;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 1rem;
+}
+
+.campo input:focus {
+    outline: none;
+    border-color: #2563eb;
+}
+
+.btn-primario {
+    width: 100%;
+    padding: 0.75rem;
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 0.5rem;
+}
+
+.btn-primario:hover {
+    background-color: #1d4ed8;
+}
+
+.error {
+    color: #dc2626;
+    font-size: 0.85rem;
+    margin-bottom: 0.75rem;
+    text-align: center;
+}
+
+.portal-body {
+    background-color: #f1f5f9;
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+}
+
+.navbar {
+    background-color: #1e293b;
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 1.5rem;
+    height: 60px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+    z-index: 100;
+}
+
+.navbar-marca {
+    font-weight: 700;
+    font-size: 1.1rem;
+    color: #38bdf8;
+}
+
+.menu-lista {
+    list-style: none;
+    display: flex;
+    gap: 0.5rem;
+    align-items: center;
+}
+
+.menu-item {
+    position: relative;
+}
+
+.menu-link {
+    background: none;
+    border: none;
+    color: #e2e8f0;
+    text-decoration: none;
+    font-size: 0.95rem;
+    padding: 0.55rem 0.9rem;
+    border-radius: 6px;
+    cursor: pointer;
+    display: inline-block;
+    transition: background 0.2s;
+}
+
+.menu-link:hover,
+.menu-link.activo {
+    background-color: #334155;
+    color: #ffffff;
+}
+
+.submenu-lista {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: #ffffff;
+    min-width: 210px;
+    list-style: none;
+    border-radius: 6px;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+    padding: 0.4rem 0;
+    z-index: 200;
+}
+
+.tiene-submenu:hover .submenu-lista {
+    display: block;
+}
+
+.submenu-lista a {
+    display: block;
+    padding: 0.6rem 1rem;
+    color: #1e293b;
+    text-decoration: none;
+    font-size: 0.9rem;
+}
+
+.submenu-lista a:hover,
+.submenu-lista a.activo {
+    background-color: #eff6ff;
+    color: #2563eb;
+    font-weight: 600;
+}
+
+.navbar-usuario {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    font-size: 0.9rem;
+}
+
+.btn-logout {
+    background-color: #dc2626;
+    color: #ffffff;
+    border: none;
+    padding: 0.45rem 0.85rem;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 0.85rem;
+}
+
+.btn-logout:hover {
+    background-color: #b91c1c;
+}
+
+.contenedor-principal {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+.bienvenida-card {
+    margin: auto;
+    background: #ffffff;
+    padding: 2.5rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    text-align: center;
+    max-width: 500px;
+}
+
+.bienvenida-card h2 {
+    color: #1e293b;
+    margin-bottom: 0.75rem;
+}
+
+.bienvenida-card p {
+    color: #64748b;
+    line-height: 1.5;
+}
+
+.visor-iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+    flex: 1;
+    background: #ffffff;
+}

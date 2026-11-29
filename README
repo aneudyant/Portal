@@ -1,0 +1,8 @@
+Portal Integrador de Ejercicios Web - UASD
+
+Aplicación web centralizada desarrollada que integra todas las prácticas de la asignatura bajo un sistema de autenticación por sesiones y un menú dinámico alimentado desde base de datos.
+
+ Credenciales de Acceso
+| Rol | Usuario | Contraseña |
+| Profesor Evaluador | `profesor` | `uasd2026` |
+| Administrador | `admin` | `admin123` |

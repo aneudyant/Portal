@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal de Ejercicios - Menú Dinámico</title>
+    <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body class="portal-body">
+    <header class="navbar">
+        <div class="navbar-marca">Portal Web UASD</div>
+
+        <nav>
+            <ul id="menuDinamico" class="menu-lista"></ul>
+        </nav>
+
+        <div class="navbar-usuario">
+            <span id="nombreUsuario">Cargando...</span>
+            <button id="btnLogout" class="btn-logout">Cerrar sesión</button>
+        </div>
+    </header>
+
+    <main class="contenedor-principal">
+        <div id="pantallaBienvenida" class="bienvenida-card">
+            <h2>Bienvenido al Portal Integrador</h2>
+            <p>Selecciona cualquiera de los ejercicios en el menú dinámico superior para visualizarlo aquí.</p>
+        </div>
+
+        <iframe id="visorEjercicio" class="visor-iframe oculto" title="Visor de Ejercicio"></iframe>
+    </main>
+
+    <script src="/js/menu.js"></script>
+</body>
+</html>

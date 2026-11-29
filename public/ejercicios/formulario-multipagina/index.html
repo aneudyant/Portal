@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario de Múltiples Páginas</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <div class="contenedor">
+        <div class="card">
+            <h2>Registro de Estudiantes (Multipáginas)</h2>
+
+            <div class="barra-pasos">
+                <div class="paso-indicador activo" id="ind-1">1. Datos Personales</div>
+                <div class="paso-indicador" id="ind-2">2. Contacto</div>
+                <div class="paso-indicador" id="ind-3">3. Académico</div>
+            </div>
+
+            <form id="formMultipagina">
+
+                <div class="pagina-paso" id="paso-1">
+                    <div class="campo">
+                        <label for="nombres">Nombres *</label>
+                        <input type="text" id="nombres" required placeholder="Ej: Aneudy Antonio">
+                    </div>
+                    <div class="campo">
+                        <label for="apellidos">Apellidos *</label>
+                        <input type="text" id="apellidos" required placeholder="Ej: De la Cruz Diaz">
+                    </div>
+                    <div class="campo">
+                        <label for="cedula">Cédula *</label>
+                        <input type="text" id="cedula" required placeholder="Ej: 001-0000000-0">
+                    </div>
+                    <div class="botones derecha">
+                        <button type="button" class="btn btn-primario" onclick="siguientePaso(1)">Siguiente →</button>
+                    </div>
+                </div>
+
+                <div class="pagina-paso oculto" id="paso-2">
+                    <div class="campo">
+                        <label for="correo">Correo Electrónico *</label>
+                        <input type="email" id="correo" required placeholder="ejemplo@correo.com">
+                    </div>
+                    <div class="campo">
+                        <label for="telefono">Teléfono *</label>
+                        <input type="tel" id="telefono" required placeholder="Ej: 809-555-1234">
+                    </div>
+                    <div class="botones">
+                        <button type="button" class="btn btn-secundario" onclick="anteriorPaso(2)">← Anterior</button>
+                        <button type="button" class="btn btn-primario" onclick="siguientePaso(2)">Siguiente →</button>
+                    </div>
+                </div>
+
+                <div class="pagina-paso oculto" id="paso-3">
+                    <div class="campo">
+                        <label for="carrera">Carrera *</label>
+                        <select id="carrera" required>
+                            <option value="">Seleccione una carrera...</option>
+                            <option value="Licenciatura en Informática">Licenciatura en Informática</option>
+                            <option value="Ingeniería en Sistemas">Ingeniería en Sistemas</option>
+                            <option value="Redes y Comunicación de Datos">Redes y Comunicación de Datos</option>
+                            <option value="Ingeniería Civil">Ingeniería Civil</option>
+                        </select>
+                    </div>
+                    <div class="campo">
+                        <label for="observaciones">Observaciones (Opcional)</label>
+                        <textarea id="observaciones" rows="3" placeholder="Comentarios adicionales..."></textarea>
+                    </div>
+
+                    <div id="resumenDatos" class="resumen-box"></div>
+
+                    <div class="botones">
+                        <button type="button" class="btn btn-secundario" onclick="anteriorPaso(3)">← Anterior</button>
+                        <button type="submit" class="btn btn-exito">Guardar en Base de Datos</button>
+                    </div>
+                </div>
+            </form>
+
+            <p id="alerta" class="alerta oculto"></p>
+        </div>
+
+        <div class="card tabla-card">
+            <h3>Registros Guardados en PostgreSQL</h3>
+            <div class="tabla-responsive">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Nombre Completo</th>
+                            <th>Cédula</th>
+                            <th>Correo</th>
+                            <th>Teléfono</th>
+                            <th>Carrera</th>
+                        </tr>
+                    </thead>
+                    <tbody id="cuerpoTabla">
+                        <tr><td colspan="6" style="text-align:center;">Cargando registros</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
